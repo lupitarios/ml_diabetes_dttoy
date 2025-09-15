@@ -15,7 +15,7 @@ def test_predict_diabetes(monkeypatch, fake_model):
     from src.api.diabetes_endpoint import predict_diabetes
 
     # Mock the model loading to use the fake model
-    monkeypatch.setattr(predict_diabetes,'src.model.artifacts.diabetes_model', lambda: fake_model)
+    #monkeypatch.setattr(predict_diabetes,'src.model.artifacts.diabetes_model', lambda: fake_model)
 
     #Call your predict function (adapt args to your real signature)
     #result = predict_diabetes
